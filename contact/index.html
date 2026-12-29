@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | 7 Brew Menu Independent 7 Brew Menu Guide</title>
+  <meta name="description" content="Contact the 7 Brew Menu editorial team to report local 7 Brew price updates, suggest secret menu recipes, or ask questions about our guides.">
+  <link rel="canonical" href="https://7brew-menu.oqbrex.com/contact/">
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+  <link rel="stylesheet" href="/assets/css/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand-link"><img src="/assets/images/logo.svg" alt="7 Brew Menu" width="190" height="40"></a>
+      <nav class="main-nav"><a href="/" class="nav-link">7 Brew Menu</a><a href="/7-brew-menu-prices/" class="nav-link">Prices</a><a href="/7-brew-nutrition-calories/" class="nav-link">Nutrition &amp; Calc</a><a href="/7-brew-secret-menu/" class="nav-link">Secret Menu</a><a href="/7-brew-locations-hours/" class="nav-link">Locations</a></nav>
+      <div class="header-actions"><button type="button" class="icon-btn" data-open-search>&#128269; <span>Search</span></button><button type="button" id="mobile-menu-toggle" class="mobile-menu-btn" aria-expanded="false" aria-label="Menu">&#9776;</button></div>
+    </div>
+    <div id="mobile-nav-drawer" class="mobile-nav-drawer"><ul class="mobile-nav-list"><li><a href="/">Home</a></li><li><a href="/7-brew-menu/">Full Menu</a></li><li><a href="/about/">About</a></li></ul></div>
+  </header>
+  <main class="section">
+    <div class="container" style="max-width:760px;">
+      <nav class="breadcrumbs"><a href="/">Home</a> &rsaquo; <span>Contact Us</span></nav>
+      <h1>Contact Us</h1>
+      <p class="lead">Have a menu correction, regional price update, or feedback on our calculators? Reach out to the 7 Brew Menu editorial team below.</p>
+      <div class="callout">
+        <p><strong>Note:</strong> We are an independent informational website and cannot process 7 Brew gift cards, refunds, rewards issues, or customer service complaints. For official support, please visit <a href="https://7brew.com" target="_blank" rel="noopener noreferrer">7brew.com</a>.</p>
+      </div>
+      <div class="tool-panel" style="margin-top:1.5rem;">
+        <form id="contact-form" style="display:grid;gap:1rem;">
+          <div class="form-group">
+            <label for="c-name">Your Name</label>
+            <input id="c-name" type="text" class="form-control" required placeholder="Alex Morgan">
+          </div>
+          <div class="form-group">
+            <label for="c-email">Email Address</label>
+            <input id="c-email" type="email" class="form-control" required placeholder="you@example.com">
+          </div>
+          <div class="form-group">
+            <label for="c-topic">Topic</label>
+            <select id="c-topic" class="form-control">
+              <option value="Price Update">Local Price / Menu Update</option>
+              <option value="Nutrition Correction">Nutrition Data Feedback</option>
+              <option value="Secret Menu">Secret Menu Submission</option>
+              <option value="General">General Inquiry</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="c-msg">Message</label>
+            <textarea id="c-msg" rows="5" class="form-control" required placeholder="Share details, state/city (if reporting local prices), or suggestions..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:fit-content;">Prepare Email Message</button>
+          <p id="contact-status" style="font-size:0.88rem;margin:0;color:var(--sage);"></p>
+        </form>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-disclaimer">This is an independent informational website and is not affiliated with, endorsed by, or sponsored by 7 Brew Coffee or its parent companies. All trademarks belong to their respective owners.</div>
+      <div class="footer-bottom"><span>&copy; 2026 7 Brew Menu.</span><span><a href="/privacy-policy/" style="color:#E5D9C9;">Privacy</a> &middot; <a href="/terms/" style="color:#E5D9C9;">Terms</a> &middot; <a href="/disclaimer/" style="color:#E5D9C9;">Disclaimer</a></span></div>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('contact-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var name = document.getElementById('c-name').value.trim();
+      var topic = document.getElementById('c-topic').value;
+      var msg = document.getElementById('c-msg').value.trim();
+      var mailto = 'mailto:editorial@7brew-menu.oqbrex.com?subject=' + encodeURIComponent('[7 Brew Menu] ' + topic + ' from ' + name) + '&body=' + encodeURIComponent(msg);
+      document.getElementById('contact-status').textContent = 'Opening your default email client to send your message to editorial@7brew-menu.oqbrex.com...';
+      window.location.href = mailto;
+    });
+  </script>
+  <script src="/assets/js/data-store.js" defer></script>
+  <script src="/assets/js/site.js" defer></script>
+</body>
+</html>

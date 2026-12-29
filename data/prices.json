@@ -1,0 +1,135 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastUpdated": "2026-12-27",
+  "currency": "USD",
+  "pricingDisclaimer": "7 Brew Coffee does not publish a single national price sheet. All figures below are independently compiled US drive-thru estimates (excluding local sales tax) and may vary by $0.25-$1.00 depending on state, city, and franchise stand.",
+  "verificationStatus": "estimated-us-average",
+  "sourceUrl": "https://7brew.com",
+  "categories": {
+    "7-originals": {
+      "label": "7 Originals (Blondie, Brunette, Smooth 7, etc.)",
+      "sizes": {
+        "Small": { "min": 4.50, "typical": 4.95, "max": 5.75 },
+        "Medium": { "min": 4.95, "typical": 5.75, "max": 6.65 },
+        "Large": { "min": 5.75, "typical": 6.50, "max": 7.25 }
+      }
+    },
+    "7-classics": {
+      "label": "7 Classics (Lattes, Mochas, Breves, Macchiatos)",
+      "sizes": {
+        "Small": { "min": 3.75, "typical": 4.35, "max": 5.10 },
+        "Medium": { "min": 4.45, "typical": 5.10, "max": 5.95 },
+        "Large": { "min": 5.15, "typical": 5.85, "max": 6.75 }
+      }
+    },
+    "house-blend": {
+      "label": "House Blend Coffee",
+      "sizes": {
+        "Small": { "min": 2.50, "typical": 2.85, "max": 3.35 },
+        "Medium": { "min": 2.85, "typical": 3.25, "max": 3.75 },
+        "Large": { "min": 3.25, "typical": 3.65, "max": 4.25 }
+      }
+    },
+    "espresso": {
+      "label": "Espresso & Americanos",
+      "sizes": {
+        "Small": { "min": 2.50, "typical": 3.10, "max": 3.75 },
+        "Medium": { "min": 3.00, "typical": 3.65, "max": 4.35 },
+        "Large": { "min": 3.50, "typical": 4.25, "max": 4.95 }
+      }
+    },
+    "cold-brew": {
+      "label": "Cold Brew",
+      "sizes": {
+        "Small": { "min": 3.75, "typical": 4.25, "max": 4.75 },
+        "Medium": { "min": 4.25, "typical": 4.85, "max": 5.45 },
+        "Large": { "min": 4.85, "typical": 5.45, "max": 6.10 }
+      }
+    },
+    "7-energy": {
+      "label": "7 Energy (Regular & Sugar-Free)",
+      "sizes": {
+        "Small": { "min": 4.25, "typical": 4.75, "max": 5.35 },
+        "Medium": { "min": 4.95, "typical": 5.55, "max": 6.25 },
+        "Large": { "min": 5.75, "typical": 6.45, "max": 7.25 }
+      }
+    },
+    "7-fizz": {
+      "label": "7 Fizz Sparkling Sodas",
+      "sizes": {
+        "Small": { "min": 2.75, "typical": 3.15, "max": 3.65 },
+        "Medium": { "min": 3.25, "typical": 3.65, "max": 4.25 },
+        "Large": { "min": 3.75, "typical": 4.25, "max": 4.95 }
+      }
+    },
+    "teas": {
+      "label": "Brewed Iced & Hot Teas",
+      "sizes": {
+        "Small": { "min": 2.50, "typical": 2.95, "max": 3.45 },
+        "Medium": { "min": 2.95, "typical": 3.45, "max": 3.95 },
+        "Large": { "min": 3.45, "typical": 3.95, "max": 4.55 }
+      }
+    },
+    "chai-matcha": {
+      "label": "Chai & Matcha Lattes",
+      "sizes": {
+        "Small": { "min": 4.25, "typical": 4.75, "max": 5.35 },
+        "Medium": { "min": 4.85, "typical": 5.45, "max": 6.10 },
+        "Large": { "min": 5.50, "typical": 6.15, "max": 6.85 }
+      }
+    },
+    "lemonades": {
+      "label": "Classic & Flavored Lemonades",
+      "sizes": {
+        "Small": { "min": 3.25, "typical": 3.65, "max": 4.15 },
+        "Medium": { "min": 3.75, "typical": 4.25, "max": 4.75 },
+        "Large": { "min": 4.25, "typical": 4.85, "max": 5.45 }
+      }
+    },
+    "smoothies": {
+      "label": "Fruit Smoothies",
+      "sizes": {
+        "Small": { "min": 4.50, "typical": 5.10, "max": 5.75 },
+        "Medium": { "min": 5.25, "typical": 5.95, "max": 6.65 },
+        "Large": { "min": 6.00, "typical": 6.75, "max": 7.50 }
+      }
+    },
+    "chillers": {
+      "label": "Blended Coffee & Energy Chillers",
+      "sizes": {
+        "Small": { "min": 4.95, "typical": 5.45, "max": 6.10 },
+        "Medium": { "min": 5.65, "typical": 6.25, "max": 6.95 },
+        "Large": { "min": 6.35, "typical": 7.10, "max": 7.95 }
+      }
+    },
+    "milkshakes": {
+      "label": "Milkshakes",
+      "sizes": {
+        "Small": { "min": 4.75, "typical": 5.25, "max": 5.95 },
+        "Medium": { "min": 5.45, "typical": 6.10, "max": 6.85 },
+        "Large": { "min": 6.25, "typical": 6.95, "max": 7.75 }
+      }
+    },
+    "kids-drinks": {
+      "label": "Kids Drinks (10-12 oz)",
+      "sizes": {
+        "Kids": { "min": 2.50, "typical": 3.15, "max": 3.95 }
+      }
+    },
+    "food-items": {
+      "label": "Muffin Tops & Grab-and-Go Bakery",
+      "sizes": {
+        "Single": { "min": 2.95, "typical": 3.35, "max": 3.95 }
+      }
+    }
+  },
+  "addOns": {
+    "extra-shot": { "name": "Extra Espresso Shot", "typical": 0.85, "range": "$0.75 - $1.00" },
+    "alt-milk": { "name": "Plant-Based Milk (Oat, Almond, Coconut)", "typical": 0.00, "range": "$0.00 (Free at most stands)" },
+    "cold-foam": { "name": "Sweet Cold Foam", "typical": 0.85, "range": "$0.75 - $1.00" },
+    "whipped-cream": { "name": "Whipped Cream", "typical": 0.50, "range": "$0.00 - $0.65" },
+    "drizzle": { "name": "Caramel or Chocolate Drizzle", "typical": 0.50, "range": "$0.50 - $0.75" },
+    "sugar-free-sub": { "name": "Sugar-Free Syrup Substitution", "typical": 0.00, "range": "$0.00 (Free at most stands)" },
+    "protein-boost": { "name": "Protein Boost", "typical": 1.25, "range": "$1.00 - $1.50" }
+  }
+}

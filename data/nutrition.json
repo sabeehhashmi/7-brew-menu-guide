@@ -1,0 +1,211 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastUpdated": "2026-12-27",
+  "nutritionDisclaimer": "7 Brew Coffee does not publish a single downloadable universal PDF for all 20,000+ custom combinations. Baseline iced/standard values below are compiled from publicly available 7 Brew nutrition references and standard coffeehouse ingredient math. Customizations, ice volume, and barista pours cause real-world variations.",
+  "sourceUrl": "https://7brew.com",
+  "items": {
+    "blondie": {
+      "label": "Blondie (Standard Iced Breve)",
+      "dataConfidence": "compiled-from-public-guides",
+      "sizes": {
+        "Small": { "calories": 280, "sugar_g": 28, "carbs_g": 31, "fat_g": 15, "protein_g": 5, "caffeine_mg": 120 },
+        "Medium": { "calories": 480, "sugar_g": 48, "carbs_g": 52, "fat_g": 25, "protein_g": 8, "caffeine_mg": 120 },
+        "Large": { "calories": 640, "sugar_g": 62, "carbs_g": 68, "fat_g": 34, "protein_g": 11, "caffeine_mg": 240 }
+      }
+    },
+    "brunette": {
+      "label": "Brunette (Standard Iced Mocha)",
+      "dataConfidence": "compiled-from-public-guides",
+      "sizes": {
+        "Small": { "calories": 270, "sugar_g": 36, "carbs_g": 40, "fat_g": 8, "protein_g": 7, "caffeine_mg": 120 },
+        "Medium": { "calories": 380, "sugar_g": 52, "carbs_g": 58, "fat_g": 11, "protein_g": 10, "caffeine_mg": 120 },
+        "Large": { "calories": 520, "sugar_g": 69, "carbs_g": 76, "fat_g": 15, "protein_g": 14, "caffeine_mg": 240 }
+      }
+    },
+    "smooth-7": {
+      "label": "Smooth 7 (Standard Iced Breve)",
+      "dataConfidence": "compiled-from-public-guides",
+      "sizes": {
+        "Small": { "calories": 300, "sugar_g": 30, "carbs_g": 33, "fat_g": 16, "protein_g": 5, "caffeine_mg": 120 },
+        "Medium": { "calories": 520, "sugar_g": 50, "carbs_g": 55, "fat_g": 27, "protein_g": 8, "caffeine_mg": 120 },
+        "Large": { "calories": 680, "sugar_g": 66, "carbs_g": 72, "fat_g": 36, "protein_g": 11, "caffeine_mg": 240 }
+      }
+    },
+    "cinnamon-roll": {
+      "label": "Cinnamon Roll (Standard Iced Breve)",
+      "dataConfidence": "compiled-from-public-guides",
+      "sizes": {
+        "Small": { "calories": 290, "sugar_g": 29, "carbs_g": 32, "fat_g": 16, "protein_g": 5, "caffeine_mg": 120 },
+        "Medium": { "calories": 500, "sugar_g": 49, "carbs_g": 54, "fat_g": 26, "protein_g": 8, "caffeine_mg": 120 },
+        "Large": { "calories": 660, "sugar_g": 64, "carbs_g": 70, "fat_g": 35, "protein_g": 11, "caffeine_mg": 240 }
+      }
+    },
+    "sweet-and-salty": {
+      "label": "Sweet & Salty (Standard Iced Breve)",
+      "dataConfidence": "compiled-from-public-guides",
+      "sizes": {
+        "Small": { "calories": 300, "sugar_g": 30, "carbs_g": 34, "fat_g": 16, "protein_g": 5, "caffeine_mg": 120 },
+        "Medium": { "calories": 520, "sugar_g": 51, "carbs_g": 56, "fat_g": 27, "protein_g": 8, "caffeine_mg": 120 },
+        "Large": { "calories": 680, "sugar_g": 66, "carbs_g": 73, "fat_g": 36, "protein_g": 11, "caffeine_mg": 240 }
+      }
+    },
+    "americano": {
+      "label": "Americano / House Blend (Black)",
+      "dataConfidence": "compiled-from-public-guides",
+      "sizes": {
+        "Small": { "calories": 10, "sugar_g": 0, "carbs_g": 1, "fat_g": 0, "protein_g": 1, "caffeine_mg": 120 },
+        "Medium": { "calories": 15, "sugar_g": 0, "carbs_g": 2, "fat_g": 0, "protein_g": 1, "caffeine_mg": 120 },
+        "Large": { "calories": 20, "sugar_g": 0, "carbs_g": 3, "fat_g": 0, "protein_g": 2, "caffeine_mg": 240 }
+      }
+    },
+    "classic-latte": {
+      "label": "Classic Whole Milk Latte (Unflavored)",
+      "dataConfidence": "estimated-from-ingredients",
+      "sizes": {
+        "Small": { "calories": 130, "sugar_g": 10, "carbs_g": 11, "fat_g": 7, "protein_g": 7, "caffeine_mg": 120 },
+        "Medium": { "calories": 190, "sugar_g": 15, "carbs_g": 16, "fat_g": 10, "protein_g": 10, "caffeine_mg": 120 },
+        "Large": { "calories": 260, "sugar_g": 20, "carbs_g": 22, "fat_g": 14, "protein_g": 14, "caffeine_mg": 240 }
+      }
+    },
+    "caramel-macchiato": {
+      "label": "Caramel Macchiato (Standard Iced)",
+      "dataConfidence": "estimated-from-ingredients",
+      "sizes": {
+        "Small": { "calories": 230, "sugar_g": 30, "carbs_g": 32, "fat_g": 7, "protein_g": 6, "caffeine_mg": 120 },
+        "Medium": { "calories": 330, "sugar_g": 42, "carbs_g": 45, "fat_g": 10, "protein_g": 9, "caffeine_mg": 120 },
+        "Large": { "calories": 440, "sugar_g": 56, "carbs_g": 60, "fat_g": 13, "protein_g": 12, "caffeine_mg": 240 }
+      }
+    },
+    "classic-mocha": {
+      "label": "Classic Mocha (Standard Iced)",
+      "dataConfidence": "estimated-from-ingredients",
+      "sizes": {
+        "Small": { "calories": 210, "sugar_g": 26, "carbs_g": 29, "fat_g": 7, "protein_g": 7, "caffeine_mg": 120 },
+        "Medium": { "calories": 310, "sugar_g": 38, "carbs_g": 42, "fat_g": 10, "protein_g": 10, "caffeine_mg": 120 },
+        "Large": { "calories": 420, "sugar_g": 51, "carbs_g": 56, "fat_g": 14, "protein_g": 14, "caffeine_mg": 240 }
+      }
+    },
+    "classic-breve": {
+      "label": "Classic Breve (Unflavored Half-and-Half)",
+      "dataConfidence": "estimated-from-ingredients",
+      "sizes": {
+        "Small": { "calories": 210, "sugar_g": 7, "carbs_g": 8, "fat_g": 18, "protein_g": 5, "caffeine_mg": 120 },
+        "Medium": { "calories": 340, "sugar_g": 11, "carbs_g": 12, "fat_g": 29, "protein_g": 8, "caffeine_mg": 120 },
+        "Large": { "calories": 460, "sugar_g": 15, "carbs_g": 16, "fat_g": 39, "protein_g": 11, "caffeine_mg": 240 }
+      }
+    },
+    "cold-brew": {
+      "label": "Cold Brew (Plain Black)",
+      "dataConfidence": "compiled-from-public-guides",
+      "sizes": {
+        "Small": { "calories": 5, "sugar_g": 0, "carbs_g": 1, "fat_g": 0, "protein_g": 0, "caffeine_mg": 150 },
+        "Medium": { "calories": 10, "sugar_g": 0, "carbs_g": 2, "fat_g": 0, "protein_g": 0, "caffeine_mg": 225 },
+        "Large": { "calories": 15, "sugar_g": 0, "carbs_g": 2, "fat_g": 0, "protein_g": 0, "caffeine_mg": 310 }
+      }
+    },
+    "7-energy-regular": {
+      "label": "7 Energy (Iced Flavored Regular)",
+      "dataConfidence": "compiled-from-public-guides",
+      "sizes": {
+        "Small": { "calories": 180, "sugar_g": 45, "carbs_g": 46, "fat_g": 0, "protein_g": 0, "caffeine_mg": 70 },
+        "Medium": { "calories": 230, "sugar_g": 57, "carbs_g": 59, "fat_g": 0, "protein_g": 0, "caffeine_mg": 110 },
+        "Large": { "calories": 350, "sugar_g": 85, "carbs_g": 88, "fat_g": 0, "protein_g": 0, "caffeine_mg": 145 }
+      }
+    },
+    "7-fizz": {
+      "label": "7 Fizz Sparkling Soda (Flavored Regular)",
+      "dataConfidence": "estimated-from-ingredients",
+      "sizes": {
+        "Small": { "calories": 90, "sugar_g": 22, "carbs_g": 23, "fat_g": 0, "protein_g": 0, "caffeine_mg": 0 },
+        "Medium": { "calories": 140, "sugar_g": 34, "carbs_g": 35, "fat_g": 0, "protein_g": 0, "caffeine_mg": 0 },
+        "Large": { "calories": 180, "sugar_g": 44, "carbs_g": 45, "fat_g": 0, "protein_g": 0, "caffeine_mg": 0 }
+      }
+    },
+    "iced-tea-unsweet": {
+      "label": "Unsweetened Brewed Iced Tea",
+      "dataConfidence": "compiled-from-public-guides",
+      "sizes": {
+        "Small": { "calories": 0, "sugar_g": 0, "carbs_g": 0, "fat_g": 0, "protein_g": 0, "caffeine_mg": 25 },
+        "Medium": { "calories": 0, "sugar_g": 0, "carbs_g": 0, "fat_g": 0, "protein_g": 0, "caffeine_mg": 40 },
+        "Large": { "calories": 5, "sugar_g": 0, "carbs_g": 1, "fat_g": 0, "protein_g": 0, "caffeine_mg": 55 }
+      }
+    },
+    "iced-tea-flavored": {
+      "label": "Flavored Iced Tea (Regular Syrup)",
+      "dataConfidence": "estimated-from-ingredients",
+      "sizes": {
+        "Small": { "calories": 80, "sugar_g": 20, "carbs_g": 20, "fat_g": 0, "protein_g": 0, "caffeine_mg": 25 },
+        "Medium": { "calories": 120, "sugar_g": 30, "carbs_g": 30, "fat_g": 0, "protein_g": 0, "caffeine_mg": 40 },
+        "Large": { "calories": 160, "sugar_g": 40, "carbs_g": 40, "fat_g": 0, "protein_g": 0, "caffeine_mg": 55 }
+      }
+    },
+    "chai-latte": {
+      "label": "Chai Latte (Standard Whole Milk)",
+      "dataConfidence": "estimated-from-ingredients",
+      "sizes": {
+        "Small": { "calories": 240, "sugar_g": 36, "carbs_g": 39, "fat_g": 6, "protein_g": 6, "caffeine_mg": 50 },
+        "Medium": { "calories": 350, "sugar_g": 52, "carbs_g": 56, "fat_g": 9, "protein_g": 9, "caffeine_mg": 70 },
+        "Large": { "calories": 460, "sugar_g": 68, "carbs_g": 73, "fat_g": 12, "protein_g": 12, "caffeine_mg": 95 }
+      }
+    },
+    "matcha-latte": {
+      "label": "Matcha Latte (Standard Whole Milk)",
+      "dataConfidence": "estimated-from-ingredients",
+      "sizes": {
+        "Small": { "calories": 220, "sugar_g": 30, "carbs_g": 33, "fat_g": 6, "protein_g": 6, "caffeine_mg": 60 },
+        "Medium": { "calories": 320, "sugar_g": 44, "carbs_g": 48, "fat_g": 9, "protein_g": 9, "caffeine_mg": 80 },
+        "Large": { "calories": 420, "sugar_g": 58, "carbs_g": 63, "fat_g": 12, "protein_g": 12, "caffeine_mg": 110 }
+      }
+    },
+    "lemonade": {
+      "label": "Classic Lemonade",
+      "dataConfidence": "estimated-from-ingredients",
+      "sizes": {
+        "Small": { "calories": 140, "sugar_g": 34, "carbs_g": 36, "fat_g": 0, "protein_g": 0, "caffeine_mg": 0 },
+        "Medium": { "calories": 210, "sugar_g": 51, "carbs_g": 54, "fat_g": 0, "protein_g": 0, "caffeine_mg": 0 },
+        "Large": { "calories": 280, "sugar_g": 68, "carbs_g": 72, "fat_g": 0, "protein_g": 0, "caffeine_mg": 0 }
+      }
+    },
+    "fruit-smoothie": {
+      "label": "Fruit Smoothie (Standard Blended)",
+      "dataConfidence": "estimated-from-ingredients",
+      "sizes": {
+        "Small": { "calories": 260, "sugar_g": 56, "carbs_g": 62, "fat_g": 0, "protein_g": 1, "caffeine_mg": 0 },
+        "Medium": { "calories": 380, "sugar_g": 82, "carbs_g": 90, "fat_g": 0, "protein_g": 1, "caffeine_mg": 0 },
+        "Large": { "calories": 510, "sugar_g": 110, "carbs_g": 120, "fat_g": 1, "protein_g": 2, "caffeine_mg": 0 }
+      }
+    },
+    "blondie-chiller": {
+      "label": "Blended Coffee Chiller",
+      "dataConfidence": "compiled-from-public-guides",
+      "sizes": {
+        "Small": { "calories": 420, "sugar_g": 54, "carbs_g": 60, "fat_g": 18, "protein_g": 6, "caffeine_mg": 85 },
+        "Medium": { "calories": 620, "sugar_g": 78, "carbs_g": 86, "fat_g": 26, "protein_g": 9, "caffeine_mg": 125 },
+        "Large": { "calories": 830, "sugar_g": 104, "carbs_g": 115, "fat_g": 35, "protein_g": 12, "caffeine_mg": 165 }
+      }
+    },
+    "milkshake": {
+      "label": "Blended Milkshake",
+      "dataConfidence": "estimated-from-ingredients",
+      "sizes": {
+        "Small": { "calories": 450, "sugar_g": 58, "carbs_g": 64, "fat_g": 19, "protein_g": 8, "caffeine_mg": 0 },
+        "Medium": { "calories": 670, "sugar_g": 86, "carbs_g": 95, "fat_g": 28, "protein_g": 12, "caffeine_mg": 0 },
+        "Large": { "calories": 890, "sugar_g": 114, "carbs_g": 126, "fat_g": 38, "protein_g": 16, "caffeine_mg": 0 }
+      }
+    },
+    "kids-drink": {
+      "label": "Kids Drink (10-12 oz)",
+      "dataConfidence": "estimated-from-ingredients",
+      "sizes": {
+        "Kids": { "calories": 150, "sugar_g": 26, "carbs_g": 29, "fat_g": 3, "protein_g": 4, "caffeine_mg": 0 }
+      }
+    },
+    "muffin-top": {
+      "label": "Bakery Muffin Top (Single)",
+      "dataConfidence": "estimated-from-ingredients",
+      "sizes": {
+        "Single": { "calories": 340, "sugar_g": 28, "carbs_g": 48, "fat_g": 15, "protein_g": 4, "caffeine_mg": 0 }
+      }
+    }
+  }
+}

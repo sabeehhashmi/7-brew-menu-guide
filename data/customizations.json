@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastUpdated": "2026-12-27",
+  "calculationRulesNote": "Adjustments below are standardized client-side estimates applied on top of baseline drink data. When a drink does not use milk (e.g., 7 Energy or plain tea), milk deltas only apply if the user explicitly adds cream.",
+  "sizes": [
+    { "id": "Small", "label": "Small (16 oz)", "oz": 16, "deltaScale": 0.75 },
+    { "id": "Medium", "label": "Medium (24 oz)", "oz": 24, "deltaScale": 1.0 },
+    { "id": "Large", "label": "Large (32 oz)", "oz": 32, "deltaScale": 1.35 },
+    { "id": "Kids", "label": "Kids (10-12 oz)", "oz": 10, "deltaScale": 0.55 }
+  ],
+  "milks": [
+    { "id": "standard", "name": "Standard / Default Milk", "priceDelta": 0.00, "calDelta": 0, "fatDelta": 0, "sugarDelta": 0, "carbDelta": 0, "proteinDelta": 0 },
+    { "id": "breve", "name": "Half-and-Half (Breve)", "priceDelta": 0.50, "calDelta": 110, "fatDelta": 12, "sugarDelta": 0, "carbDelta": 0, "proteinDelta": -1 },
+    { "id": "whole", "name": "Whole Milk", "priceDelta": 0.00, "calDelta": -90, "fatDelta": -10, "sugarDelta": 2, "carbDelta": 2, "proteinDelta": 2 },
+    { "id": "skim", "name": "Skim / Nonfat Milk", "priceDelta": 0.00, "calDelta": -150, "fatDelta": -17, "sugarDelta": 2, "carbDelta": 2, "proteinDelta": 3 },
+    { "id": "almond", "name": "Almond Milk (Free at most stands)", "priceDelta": 0.00, "calDelta": -180, "fatDelta": -14, "sugarDelta": -4, "carbDelta": -4, "proteinDelta": -4 },
+    { "id": "oat", "name": "Oat Milk (Free at most stands)", "priceDelta": 0.00, "calDelta": -100, "fatDelta": -12, "sugarDelta": 1, "carbDelta": 6, "proteinDelta": -3 },
+    { "id": "coconut", "name": "Coconut Milk (Free at most stands)", "priceDelta": 0.00, "calDelta": -140, "fatDelta": -11, "sugarDelta": -2, "carbDelta": -2, "proteinDelta": -4 },
+    { "id": "none", "name": "No Milk / Dairy-Free Base", "priceDelta": 0.00, "calDelta": 0, "fatDelta": 0, "sugarDelta": 0, "carbDelta": 0, "proteinDelta": 0 }
+  ],
+  "sweetness": [
+    { "id": "regular", "name": "Regular Sweetness", "syrupMultiplier": 1.0, "sugarFree": false },
+    { "id": "half-sweet", "name": "1/2 Sweet (Half Syrup)", "syrupMultiplier": 0.5, "sugarFree": false },
+    { "id": "quarter-sweet", "name": "1/4 Sweet (Light Syrup)", "syrupMultiplier": 0.25, "sugarFree": false },
+    { "id": "sugar-free", "name": "Sugar-Free Syrups / Base", "syrupMultiplier": 0.0, "sugarFree": true },
+    { "id": "extra-sweet", "name": "Extra Sweet (+50% Syrup)", "syrupMultiplier": 1.5, "sugarFree": false }
+  ],
+  "extras": [
+    { "id": "extra-shot", "name": "Extra Espresso Shot", "priceDelta": 0.85, "calDelta": 5, "sugarDelta": 0, "carbDelta": 1, "fatDelta": 0, "proteinDelta": 0, "caffeineDelta": 63 },
+    { "id": "cold-foam", "name": "Sweet Cold Foam", "priceDelta": 0.85, "calDelta": 110, "sugarDelta": 11, "carbDelta": 12, "fatDelta": 7, "proteinDelta": 1, "caffeineDelta": 0 },
+    { "id": "whipped-cream", "name": "Whipped Cream", "priceDelta": 0.50, "calDelta": 80, "sugarDelta": 4, "carbDelta": 4, "fatDelta": 7, "proteinDelta": 0, "caffeineDelta": 0 },
+    { "id": "caramel-drizzle", "name": "Caramel Drizzle", "priceDelta": 0.50, "calDelta": 60, "sugarDelta": 11, "carbDelta": 13, "fatDelta": 1, "proteinDelta": 0, "caffeineDelta": 0 },
+    { "id": "mocha-drizzle", "name": "Chocolate Mocha Drizzle", "priceDelta": 0.50, "calDelta": 50, "sugarDelta": 10, "carbDelta": 12, "fatDelta": 1, "proteinDelta": 1, "caffeineDelta": 5 },
+    { "id": "protein-boost", "name": "Protein Boost (~15g)", "priceDelta": 1.25, "calDelta": 70, "sugarDelta": 1, "carbDelta": 2, "fatDelta": 0, "proteinDelta": 15, "caffeineDelta": 0 }
+  ]
+}

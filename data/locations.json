@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastUpdated": "2026-12-27",
+  "sourceUrl": "https://7brew.com/locations",
+  "verificationStatus": "verified-official-overview",
+  "brandOverview": {
+    "foundedYear": 2017,
+    "foundedCity": "Rogers, Arkansas",
+    "format": "Double-lane drive-thru coffee stands (no indoor dining room)",
+    "officialLocatorUrl": "https://7brew.com/locations"
+  },
+  "typicalHours": [
+    { "days": "Sunday - Thursday", "hours": "5:30 AM - 10:00 PM", "note": "Standard schedule at most US stands; verify local hours before visiting." },
+    { "days": "Friday - Saturday", "hours": "5:30 AM - 11:00 PM", "note": "Extended late-evening drive-thru service at most locations." }
+  ],
+  "holidayNote": "Holiday hours (Thanksgiving, Christmas Eve, Christmas Day, New Year's Day) vary by franchise operator. Always check the official 7 Brew locator or Google Maps listing before driving over.",
+  "regions": [
+    {
+      "region": "South Central & Founding Markets",
+      "states": ["Arkansas (Home State)", "Texas", "Oklahoma", "Missouri", "Louisiana", "Kansas"],
+      "highlights": "Highest density of established 7 Brew stands, starting from the original Rogers, AR stand."
+    },
+    {
+      "region": "Southeast",
+      "states": ["Tennessee", "Florida", "Georgia", "North Carolina", "South Carolina", "Alabama", "Mississippi", "Kentucky"],
+      "highlights": "Rapidly expanding drive-thru corridors along suburban commuter routes and university towns."
+    },
+    {
+      "region": "Midwest & Great Plains",
+      "states": ["Indiana", "Ohio", "Illinois", "Iowa", "Nebraska", "Michigan", "Wisconsin"],
+      "highlights": "Growing footprint featuring year-round hot breves and iced 7 Energy stands."
+    },
+    {
+      "region": "Northeast & Mountain West",
+      "states": ["Pennsylvania", "New York", "Virginia", "West Virginia", "New Mexico", "Colorado", "Arizona"],
+      "highlights": "Newer franchise expansion markets with stands opening steadily across regional metros."
+    }
+  ]
+}
